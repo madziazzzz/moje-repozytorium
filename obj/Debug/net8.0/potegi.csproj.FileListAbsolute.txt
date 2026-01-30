@@ -1,0 +1,14 @@
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/bin/Debug/net8.0/potegi
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/bin/Debug/net8.0/potegi.deps.json
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/bin/Debug/net8.0/potegi.runtimeconfig.json
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/bin/Debug/net8.0/potegi.dll
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/bin/Debug/net8.0/potegi.pdb
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/potegi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/potegi.AssemblyInfoInputs.cache
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/potegi.AssemblyInfo.cs
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/potegi.csproj.CoreCompileInputs.cache
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/potegi.dll
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/refint/potegi.dll
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/potegi.pdb
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/potegi.genruntimeconfig.cache
+/Users/madzia/Documents/giganci/C#/zGithuubem/potegi/obj/Debug/net8.0/ref/potegi.dll
