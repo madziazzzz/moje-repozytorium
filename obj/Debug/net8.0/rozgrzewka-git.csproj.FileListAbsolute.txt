@@ -1,0 +1,15 @@
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/bin/Debug/net8.0/rozgrzewka-git
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/bin/Debug/net8.0/rozgrzewka-git.deps.json
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/bin/Debug/net8.0/rozgrzewka-git.runtimeconfig.json
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/bin/Debug/net8.0/rozgrzewka-git.dll
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/bin/Debug/net8.0/rozgrzewka-git.pdb
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.GeneratedMSBuildEditorConfig.editorconfig
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.AssemblyInfoInputs.cache
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.AssemblyInfo.cs
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.csproj.CoreCompileInputs.cache
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.sourcelink.json
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.dll
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/refint/rozgrzewka-git.dll
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.pdb
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/rozgrzewka-git.genruntimeconfig.cache
+/Users/madzia/Documents/giganci/C#/zGithuubem/super-repo/obj/Debug/net8.0/ref/rozgrzewka-git.dll
